@@ -219,6 +219,9 @@ For storage, the onboard 16 MB flash contains the System 7.1 startup disk and a 
 
 ![Boot menu](/assets/images/VintageNotebook/DSC5229.jpg)
 
+And here is the youtube to showcase some basics.
+{% include video id="xPC3KHEQ7Uw" provider="youtube" %}
+
 ## Conclusion
 
 The files are now on [GitHub](https://github.com/will127534/RP2350-emulated-vintage-notebook) if you want them, including the 3D case design and the motherboard design. Also checkout the documentations for more details in to the software arch. 
